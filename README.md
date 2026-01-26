@@ -14,6 +14,6 @@ You can use the following code to run our demo.<br>
 Foe example: python train.py --data_path dataset/DrugBank/DrugBank.csv --dataset_type classification --split_type stratified --smiles_columns smiles --ignore_columns sequence --target_columns label --num_folds 10  --metric auc --epochs 50 --batch_size 50 --aggregation mean --dropout 0.1
 
 # Notice
-We uploaded the pt file of the model's weights on the equilibrium datasets Human, C.elegans, DrugBank, and BioSNAP datasets to Google Driver
-https://drive.google.com/drive/folders/15pz5F-UWmau7I69cYnwVSeYsLKZJrPnm?usp=drive_link
+We uploaded the datasets and other files to Google Driver https://drive.google.com/drive/folders/1d-36h7gvekXEeWpeHRaUSiejthO2Orxc?usp=drive_link
+
 
